@@ -4,7 +4,7 @@ Debates wiki
 Segmentation
 ---
 
-###Sentences segmentation
+### Sentences segmentation
 
 Segmentation of dicourse in sentences tabular
 ```python
@@ -13,7 +13,7 @@ sentences = "It's a great thing for companies to expand. And when these people a
 sNLP = parseNLP.StanfordNLP()
 sentences_tab = sNLP.segmente(sentences) #segmentation par phrase
 ```
-###EDU segmentation
+### EDU segmentation
 Segmentation of sentence in EDU tabular.
 [TODO]
 
