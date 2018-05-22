@@ -17,5 +17,6 @@ sentences_tab = sNLP.segmente(sentences) #segmentation par phrase
 ```
 ### EDU segmentation
 Segmentation of sentence in EDU tabular.
+
 [TODO]
 
