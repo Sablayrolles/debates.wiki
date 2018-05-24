@@ -4,8 +4,6 @@ Debates wiki
 Segmentation
 ---
 
-[TOC]
-
 ### Sentences segmentation
 
 Segmentation of dicourse in sentences tabular
@@ -19,7 +17,7 @@ sentences_tab = sNLP.segmente(sentences) #segmentation par phrase
 ```
 ### EDU segmentation
 
-#### Ponctuation
+**Ponctuation**
 
 Segmentation of sentence in EDU with ponctuation.
 
@@ -38,7 +36,7 @@ for s in sentences_tab:
     EDU_punct_tab.extend(sSpliter.punct_split(s)) #segmentation par symbole de ponctuation
 ```
 
-####Ponctuation and link words
+**Ponctuation and link words**
 
 Segmentation of EDU in smaller EDU with link words
 

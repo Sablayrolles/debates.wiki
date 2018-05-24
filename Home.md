@@ -1,7 +1,5 @@
 # Wiki Debates
 
-[TOC]
-
 ## Informations
 
 - **Project's name** : debates 
