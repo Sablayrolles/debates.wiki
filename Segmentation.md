@@ -60,4 +60,6 @@ EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and 
 --->
 
 
-​										[Home](https://github.com/Sablayrolles/debates/wiki)
+|:-----:|
+|[Home](https://github.com/Sablayrolles/debates/wiki)|
+|:-----:|
