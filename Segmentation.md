@@ -57,9 +57,7 @@ for s in sentences_tab:
     
 EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and smaller ponctuation
 ```
---->
 
-
-|:-----:|
-|[Home](https://github.com/Sablayrolles/debates/wiki)|
-|:-----:|
+| **Home wiki file**                   |
+| :---------------------------: |
+| *[Home](https://github.com/Sablayrolles/debates/wiki)* |
