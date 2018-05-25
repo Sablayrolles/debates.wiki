@@ -36,6 +36,7 @@ for s in sentences_tab:
     EDU_punct_tab.extend(sSpliter.punct_split(s)) #segmentation par symbole de ponctuation
 ```
 
+<!---
 **Ponctuation and link words**
 
 Segmentation of EDU in smaller EDU with link words
@@ -56,7 +57,7 @@ for s in sentences_tab:
     
 EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and smaller ponctuation
 ```
-
+--->
 
 
 ​										[Home](https://github.com/Sablayrolles/debates/wiki)
