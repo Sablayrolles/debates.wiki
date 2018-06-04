@@ -59,7 +59,11 @@ EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and 
 
 ### Precision and recall for splitters
 
-| **Size paragraph**  | **Sentences splitter**   |      **Sentences and punctuation splitter**      |      **Sentences, punctuation and linkword splitter**      |
+- **Sentences splitter** : splitter on sentences
+- **Punctuation splitter** : splitter on sentences and punctuation
+- **Linkword splitter** : splitter on sentences, punctuation and linkwords
+
+| **Size paragraph**  | **Sentences splitter**   |      **Punctuation splitter**      |      **Linkword splitter**      |
 |----------|----------|-------------|
 | *<u>small</u>* | *p* = 1.0, *r* = 0.74 | *p* = 0.94, *r* = 0.83 | *p* = 0.89, *r* = 1.0|
 | *<u>medium</u>* | *p* = 0.97, *r* = 0.74 | *p* = 0.92, *r* = 0.80 | *p* = 0.89, *r* = 0.81|
