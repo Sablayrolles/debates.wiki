@@ -70,7 +70,8 @@ EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and 
 | *<u>long</u>* | *p* = 1.0, *r* = 0.64 | *p* = 1.0, *r* = 0.72| *p* = 0.92, *r* = 0.88 |
 | **<u>Corpus</u>** | ***p* = 0.99, *r* = 0.73**  | ***p* = 0.91, *r* = 0.75** | ***p* = 0.89, *r* = 0.95** |
 
+<center>
 | **Home wiki file**                   |
 | :---------------------------: |
 | *[Home](https://github.com/Sablayrolles/debates/wiki)* |
-
+</center>
