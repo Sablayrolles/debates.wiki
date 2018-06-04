@@ -1,10 +1,8 @@
-Debates wiki
+Debates wiki -- Segmentation
 ===
 
-Segmentation
+Sentences segmentation
 ---
-
-### Sentences segmentation
 
 Segmentation of dicourse in sentences tabular
 ```python
@@ -15,9 +13,11 @@ sentences = "It's a great thing for companies to expand. And when these people a
 sNLP = parseNLP.StanfordNLP()
 sentences_tab = sNLP.segmente(sentences) #segmentation par phrase
 ```
-### EDU segmentation
 
-**Ponctuation**
+EDU segmentation
+--
+
+### Ponctuation
 
 Segmentation of sentence in EDU with ponctuation.
 
@@ -36,7 +36,7 @@ for s in sentences_tab:
     EDU_punct_tab.extend(sSpliter.punct_split(s)) #segmentation par symbole de ponctuation
 ```
 
-**Ponctuation and link words**
+### Ponctuation and link words
 
 Segmentation of EDU in smaller EDU with link words
 
@@ -57,7 +57,8 @@ for s in sentences_tab:
 EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and smaller ponctuation
 ```
 
-### Precision and recall for splitters
+Precision and recall for splitters
+---
 
 - **Sentences splitter** : splitter on sentences
 - **Punctuation splitter** : splitter on sentences and punctuation
