@@ -57,7 +57,7 @@ for s in sentences_tab:
 EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and smaller ponctuation
 ```
 
-###Precision and recall for splitters
+### Precision and recall for splitters
 
 | **Size paragraph**  | **Sentences splitter**   |      **Sentences and punctuation splitter**      |      **Sentences, punctuation and linkword splitter**      |
 |----------|----------|-------------|
