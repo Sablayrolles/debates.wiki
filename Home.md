@@ -11,6 +11,6 @@
 
 ## Summary
 
-[Installation](https://github.com/Sablayrolles/debates/wiki/Installation)
+1. [Installation](https://github.com/Sablayrolles/debates/wiki/Installation)
+2. [Segmentation](https://github.com/Sablayrolles/debates/wiki/Segmentation)
 
-[Segmentation](https://github.com/Sablayrolles/debates/wiki/Segmentation)
