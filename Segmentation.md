@@ -63,8 +63,8 @@ EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and 
 - **Punctuation splitter** : splitter on sentences and punctuation
 - **Linkword splitter** : splitter on sentences, punctuation and linkwords
 
-| **Size paragraph**  | **Sentences splitter**   |      **Punctuation splitter**      |      **Linkword splitter**      |
-|----------|----------|-------------|
+|**Size paragraph**|**Sentences splitter**|**Punctuation splitter**|**Linkword splitter**|
+|-----|-----|-----|-----|
 | *<u>small</u>* | *p* = 1.0, *r* = 0.74 | *p* = 0.94, *r* = 0.83 | *p* = 0.89, *r* = 1.0|
 | *<u>medium</u>* | *p* = 0.97, *r* = 0.74 | *p* = 0.92, *r* = 0.80 | *p* = 0.89, *r* = 0.81|
 | *<u>long</u>* | *p* = 1.0, *r* = 0.64 | *p* = 1.0, *r* = 0.72| *p* = 0.92, *r* = 0.88 |
@@ -73,3 +73,4 @@ EDUs = sSpliter.linkwords_split(EDU_punct_tab) #segmentation par link words and 
 | **Home wiki file**                   |
 | :---------------------------: |
 | *[Home](https://github.com/Sablayrolles/debates/wiki)* |
+
