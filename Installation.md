@@ -12,7 +12,7 @@ $ pip install -r ./step\_1/requirements.txt		    #installation des requirements
 $ pip install -r ./step2\_M1/requirements.txt		#installation des requirements
 ```
 
-| **Home wiki file**                   |
-| :---------------------------: |
-| *[Home](https://github.com/Sablayrolles/debates/wiki)* |
+		| **Home wiki file**                   |
+		| :---------------------------: |
+		| *[Home](https://github.com/Sablayrolles/debates/wiki)* |
 

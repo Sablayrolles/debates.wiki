@@ -56,9 +56,7 @@ We need to defined before the notation of the reactions :
 - **Other** : Any kind of EDU that can't be classified
 	- Surface_act : "Assertion" or "Question"
 	- Emitter : who's speaking
-
-<center>
-| **Home wiki file**                   |
-| :---------------------------: |
-| *[Home](https://github.com/Sablayrolles/debates/wiki)* |
-</center>
+	
+		| **Home wiki file**                   |
+		| :---------------------------: |
+		| *[Home](https://github.com/Sablayrolles/debates/wiki)* |
