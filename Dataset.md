@@ -16,6 +16,8 @@ You have the following list of dataset to help you managing it :
 	echo "-y : ajoute l'annee 'year' pour le pays 'name'"
 	echo "-d : ajoute un debat dans le pays 'name' pour l'annee 'year'"
 ```
+- create_aam_as_files.py : create .aam and .as files (need to use directory_creator before)
+  See below for informations about the strcuture of infos.xml
 
 Composition
 ---
