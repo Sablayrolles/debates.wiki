@@ -1,4 +1,4 @@
-Debates wiki -- Segmentation
+Debates wiki -- Installation
 ===
 
 Installation
