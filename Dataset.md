@@ -8,7 +8,7 @@ Scripts
 ---
 
 You have the following list of dataset to help you managing it :
-- directory_creator.sh : create directories automaticly
+- **directory_creator.sh** : create directories automaticly
 ```sh
 	echo "Usage : directory_creator.sh -[h|c|y|d] (name) (year)"
 	echo "-h : affiche l'aide et quitte"
@@ -16,7 +16,7 @@ You have the following list of dataset to help you managing it :
 	echo "-y : ajoute l'annee 'year' pour le pays 'name'"
 	echo "-d : ajoute un debat dans le pays 'name' pour l'annee 'year'"
 ```
-- create_aam_as_files.py : create .aam and .as files (need to use directory_creator before)
+- **create_aam_as_files.py** : create .aam and .as files (need to use directory_creator before)
   See below for informations about the strcuture of infos.xml
 
 Composition
