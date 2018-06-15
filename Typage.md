@@ -57,6 +57,8 @@ We need to defined before the notation of the reactions :
 	- Surface_act : "Assertion" or "Question"
 	- Emitter : who's speaking
 
+<center>
 | **Home wiki file**                   |
 | :---------------------------: |
 | *[Home](https://github.com/Sablayrolles/debates/wiki)* |
+</center>
