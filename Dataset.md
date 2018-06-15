@@ -4,6 +4,22 @@ Debates wiki -- Dataset
 Dataset
 ---
 
+Scripts
+---
+
+You have the following list of dataset to help you managing it :
+- directory_creator.sh : create directories automaticly
+```sh
+	echo "Usage : directory_creator.sh -[h|c|y|d] (name) (year)"
+	echo "-h : affiche l'aide et quitte"
+	echo "-c : creer le pays 'name'"
+	echo "-y : ajoute l'annee 'year' pour le pays 'name'"
+	echo "-d : ajoute un debat dans le pays 'name' pour l'annee 'year'"
+```
+
+Composition
+---
+
 The dataset is group by country and year of debates following this tree:
 ```
 dataset/
