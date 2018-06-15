@@ -71,6 +71,21 @@ Precision and recall for splitters
 | *<u>long</u>* | *p* = 1.0, *r* = 0.64 | *p* = 1.0, *r* = 0.72| *p* = 0.92, *r* = 0.88 |
 | **<u>Corpus</u>** | ***p* = 0.99, *r* = 0.73**  | ***p* = 0.91, *r* = 0.75** | ***p* = 0.89, *r* = 0.95** |
 
+Examples
+---
+
+Some of examples files in examples/ can help you to use this project
+
++--------------------------------------------------------------+------------------------------------------------------------------------------+
+| **Files**                                                    | **Description**                                                              |
++==============================================================+==============================================================================+
+| *sentences\_segmentation.py*                                 | Segmentation of a paragraph in sentences tabular                             |
++--------------------------------------------------------------+------------------------------------------------------------------------------+
+| *sentences\_n\_punctuation\_segmentation.py*                 | Segmentation of a paragraph in EDU tabular using punctuation                 |
++--------------------------------------------------------------+------------------------------------------------------------------------------+
+| *sentences\_n\_punctuation\_n\_linkwords\_segmentation.py*   | Segmentation of a paragraph in EDU tabular using punctuation and linkwords   |
++--------------------------------------------------------------+------------------------------------------------------------------------------+
+
 -----
 **Home wiki file** : [Home](https://github.com/Sablayrolles/debates/wiki)
 -----
