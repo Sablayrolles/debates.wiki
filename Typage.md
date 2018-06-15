@@ -4,7 +4,7 @@ Debates wiki -- Typage
 Typage
 ---
 
-To calculate score on a debates we use some type of EDU(Elementary Discourse Unit) also named segment too here, to put some unitary score. We defined here their types and to what they correspond. We have used the Glozz's software to annotate the training corpus.
+To calculate score on a debates we use some type of EDU(Elementary Discourse Unit) also named segment too here, to put some unitary score. We defined here their types and to what they correspond. We have used the [Glozz's software](http://glozz.free.fr/) to annotate the training corpus.
 
 We need to defined before the notation of the reactions :
 - **+** : positive reactions like applause or laugh
