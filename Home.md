@@ -13,4 +13,5 @@
 
 1. [Installation](https://github.com/Sablayrolles/debates/wiki/Installation)
 2. [Segmentation](https://github.com/Sablayrolles/debates/wiki/Segmentation)
+3. [Typage](https://github.com/Sablayrolles/debates/wiki/Typage)
 
