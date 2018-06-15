@@ -73,6 +73,6 @@ Precision and recall for splitters
 
 
 
-					| **Home wiki file**                   |
-					| :---------------------------: |
-					| *[Home](https://github.com/Sablayrolles/debates/wiki)* |
+			| **Home wiki file**                   |
+			| :---------------------------: |
+			| *[Home](https://github.com/Sablayrolles/debates/wiki)* |
