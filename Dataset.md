@@ -36,7 +36,9 @@ dataset/
 - **reactions/** same format as brut but contains also the reactions from the persons (format will be changed in the future for easier use and annotation [glozz])
 - **annotated/** contains the files for glozz annoted and the parameters file (need to add auto generate method for this)
 - **infos.xml** contains data about the debates
-- (need to add script for auto generate glozz files and segmented files)
+
+
+(need to add script for auto generate glozz files and segmented files and annoted reations easier)
 
 
 Infos.xml
