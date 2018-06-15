@@ -12,7 +12,8 @@
 ## Summary
 
 1. [Installation](https://github.com/Sablayrolles/debates/wiki/Installation)
-2. [Segmentation](https://github.com/Sablayrolles/debates/wiki/Segmentation)
-3. [Typage](https://github.com/Sablayrolles/debates/wiki/Typage)
-4. [Features](https://github.com/Sablayrolles/debates/wiki/Features)
+2. [Dataset](https://github.com/Sablayrolles/debates/wiki/Dataset)
+1. [Segmentation](https://github.com/Sablayrolles/debates/wiki/Segmentation)
+1. [Typage](https://github.com/Sablayrolles/debates/wiki/Typage)
+1. [Features](https://github.com/Sablayrolles/debates/wiki/Features)
 
