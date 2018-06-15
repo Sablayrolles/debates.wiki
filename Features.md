@@ -26,6 +26,23 @@ f = computeFeatures.returnFeatures(s, ["as?", "as!", "nb1stPers", "nb2ndPers"])
 print(f)
 ```
 
+List of features
+---
+
+**<u>default</u>**
+- num : number of the EDU in corpus
+- edu : text of EDU
+- question : number of the question associate in the debate 
+
+**<u>optionnals</u>**
+- **"as?"** : return *1* if there is '?' character *0* else
+- **"as!"** : return *1* if there is '!' character *0* else
+- **"as..."** : return *1* if there is '...' character *0* else
+- **"nb1stPers"** return number of 1st singular and plural personal pronoum
+- **"nb2ndPers"** return number of 2nd singular and plural personal pronoum
+- **"nb3rdSingPers"** return number of 3rd singular personal pronoum
+- **"nb3rdPluPers"** return number of 3rd plural personal pronoum
+
 Examples
 ---
 
