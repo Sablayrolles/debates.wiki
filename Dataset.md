@@ -80,6 +80,16 @@ The file need absolutly to respect this format :
 </informations>
 ```
 
+Format
+---
+
+The script need to be like below:
+```
+NAME: text
+
+NAME: text
+```
+
 -----
 **Home wiki file** : [Home](https://github.com/Sablayrolles/debates/wiki)
 -----
