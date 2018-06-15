@@ -16,5 +16,5 @@ We use the library coreNLP written by Stanford University:
 [How to Install coreNLP](https://stanfordnlp.github.io/CoreNLP/corenlp-server.html)
 
 -----
-
 **Home wiki file** : [Home](https://github.com/Sablayrolles/debates/wiki)
+-----
